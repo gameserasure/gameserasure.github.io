@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -55,6 +54,18 @@
             border-radius: 6px;
         }
 
+        .notice {
+            margin: 20px 0;
+            padding: 16px 20px;
+            background: #0c1d31;
+            border-left: 3px solid #e8c778;
+            border-radius: 6px;
+        }
+
+        .warning {
+            color: #ffd166;
+        }
+
         footer {
             margin-top: 40px;
             color: #a8b5c5;
@@ -81,6 +92,11 @@
     <h1>CardTactics 계정 삭제</h1>
     <p>개발자: Erasure Games</p>
 
+    <p>
+        CardTactics는 게임 내 계정 삭제와
+        게임 외부에서의 계정 삭제 요청을 지원합니다.
+    </p>
+
     <h2>1. 게임 내 계정 삭제</h2>
 
     <ol>
@@ -91,12 +107,47 @@
         <li>삭제 내용을 확인하고 삭제를 진행합니다.</li>
     </ol>
 
-    <p>
-        삭제된 계정과 삭제된 게임 진행 정보는
+    <p class="warning">
+        삭제된 계정과 게임 진행 정보는
         복구할 수 없습니다.
     </p>
 
-    <h2>2. 외부 계정 삭제 요청</h2>
+    <h2>2. 삭제 인증 코드 발급</h2>
+
+    <p>
+        게임 외부에서 계정 삭제를 요청하려면
+        Guest ID와 삭제 인증 코드가 필요합니다.
+    </p>
+
+    <ol>
+        <li>CardTactics를 실행합니다.</li>
+        <li>메인 화면에서 설정을 엽니다.</li>
+        <li>계정 및 개인정보를 선택합니다.</li>
+        <li>삭제 인증 코드를 선택합니다.</li>
+        <li>코드 발급 버튼을 누릅니다.</li>
+        <li>ID 및 코드 복사 버튼을 누릅니다.</li>
+        <li>복사한 정보를 안전한 곳에 보관합니다.</li>
+    </ol>
+
+    <div class="notice">
+        <p class="warning">
+            앱을 삭제하기 전에 Guest ID와
+            삭제 인증 코드를 보관해 주세요.
+        </p>
+
+        <p>
+            인증 코드를 재발급하면 기존 코드는
+            무효화됩니다.
+        </p>
+
+        <p>
+            삭제 인증 코드는 계정 삭제에 사용되는
+            민감한 정보입니다. 공식 계정 삭제 요청
+            이외의 목적으로 다른 사람에게 공유하지 마세요.
+        </p>
+    </div>
+
+    <h2>3. 외부 계정 삭제 요청</h2>
 
     <p>
         게임에 접속할 수 없거나 이미 앱을 삭제한 경우,
@@ -114,37 +165,89 @@
 
     <ul>
         <li>게임 이름: CardTactics</li>
-        <li>사용했던 게임 내 닉네임</li>
+        <li>Guest ID</li>
+        <li>가장 최근에 발급받은 삭제 인증 코드</li>
         <li>계정 삭제 요청 내용</li>
     </ul>
 
     <p>
-        계정 소유권 확인을 위해 추가 정보를 요청할 수 있습니다.
-        비밀번호나 인증 토큰은 보내지 마세요.
+        제출한 정보를 통해 계정 소유권을 확인한 후
+        계정 삭제를 처리합니다.
+        처리 결과는 이메일로 안내합니다.
+    </p>
+
+    <p>
+        삭제 인증 코드 이외의 비밀번호,
+        로그인 인증 토큰 또는 기타 민감한 정보는
+        보내지 마세요.
     </p>
 
     <a class="button"
-       href="mailto:gameserasure@gmail.com?subject=CardTactics%20Account%20Deletion">
+       href="mailto:gameserasure@gmail.com?subject=CardTactics%20Account%20Deletion&amp;body=Game%3A%20CardTactics%0D%0AGuest%20ID%3A%20%0D%0ADeletion%20Code%3A%20%0D%0ARequest%3A%20">
         계정 삭제 요청
     </a>
 
-    <h2>3. 삭제 대상 데이터</h2>
+    <h2>4. 삭제 인증 코드 분실</h2>
+
+    <p>
+        게임에 접속할 수 있는 경우,
+        게임 내에서 삭제 인증 코드를 다시 발급받거나
+        직접 계정을 삭제할 수 있습니다.
+    </p>
+
+    <p>
+        게임에 접속할 수 없고 삭제 인증 코드도
+        분실한 경우, 위 이메일로 문의해 주세요.
+    </p>
+
+    <p>
+        계정 소유권 확인을 위해 추가 정보를
+        요청할 수 있습니다.
+        계정 소유권을 확인할 수 없는 경우에는
+        다른 이용자의 계정 보호를 위해
+        삭제 요청을 처리하지 못할 수 있습니다.
+    </p>
+
+    <h2>5. 삭제 대상 데이터</h2>
 
     <ul>
-        <li>게스트 계정 정보</li>
+        <li>게스트 계정 정보 및 Guest ID</li>
         <li>게임 내 닉네임</li>
+        <li>계정 인증 정보 및 삭제 인증 코드 정보</li>
         <li>레벨 및 경험치</li>
-        <li>계정에 연결된 전적 및 통계</li>
+        <li>계정에 연결된 게임 전적 및 통계</li>
     </ul>
 
     <p>
-        외부 삭제 요청은 계정 소유권 확인 후 처리하며,
-        처리 결과를 이메일로 안내합니다.
+        계정 삭제가 완료되면 해당 계정으로
+        게임 서비스를 이용할 수 없으며,
+        삭제된 게임 진행 정보는 복구할 수 없습니다.
+    </p>
+
+    <h2>6. 데이터 보관 및 개인정보처리방침</h2>
+
+    <p>
+        계정 삭제 후에도 재해 복구를 위한 백업,
+        서비스 보안 및 오류 대응을 위한 기록,
+        관련 법령에 따라 보관이 필요한 정보가
+        일정 기간 남아 있을 수 있습니다.
     </p>
 
     <p>
         광고 서비스에서 별도로 처리하는 데이터는
         해당 서비스의 개인정보처리방침이 적용됩니다.
+    </p>
+
+    <p>
+        개인정보 처리 및 데이터 보관에 관한
+        자세한 내용은 아래 개인정보처리방침을
+        확인해 주세요.
+    </p>
+
+    <p>
+        <a href="privacy-policy.html">
+            CardTactics 개인정보처리방침
+        </a>
     </p>
 
     <hr>
@@ -153,6 +256,12 @@
 
         <h1>CardTactics Account Deletion</h1>
         <p>Developer: Erasure Games</p>
+
+        <p>
+            CardTactics supports both in-app account
+            deletion and account deletion requests
+            outside the app.
+        </p>
 
         <h2>1. Delete Your Account In-App</h2>
 
@@ -164,12 +273,48 @@
             <li>Review and confirm the deletion.</li>
         </ol>
 
-        <p>
-            Deleted accounts and deleted game progress
+        <p class="warning">
+            Deleted accounts and game progress
             cannot be recovered.
         </p>
 
-        <h2>2. Request Account Deletion Outside the App</h2>
+        <h2>2. Obtain an Account Deletion Code</h2>
+
+        <p>
+            To request account deletion outside the app,
+            you need your Guest ID and deletion code.
+        </p>
+
+        <ol>
+            <li>Launch CardTactics.</li>
+            <li>Open Settings from the main menu.</li>
+            <li>Select Account and Privacy.</li>
+            <li>Select Deletion Code.</li>
+            <li>Tap Issue Code.</li>
+            <li>Tap Copy ID and Code.</li>
+            <li>Keep the copied information in a secure place.</li>
+        </ol>
+
+        <div class="notice">
+            <p class="warning">
+                Save your Guest ID and deletion code
+                before uninstalling the app.
+            </p>
+
+            <p>
+                Issuing a new deletion code invalidates
+                the previous code.
+            </p>
+
+            <p>
+                Your deletion code is sensitive information
+                used for account deletion.
+                Do not share it with others except when
+                submitting an official account deletion request.
+            </p>
+        </div>
+
+        <h2>3. Request Account Deletion Outside the App</h2>
 
         <p>
             If you cannot access the game or have already
@@ -188,40 +333,92 @@
 
         <ul>
             <li>Game name: CardTactics</li>
-            <li>Your in-game nickname</li>
+            <li>Your Guest ID</li>
+            <li>Your most recently issued deletion code</li>
             <li>Your account deletion request</li>
         </ul>
 
         <p>
-            Additional information may be requested to verify
-            account ownership. Do not send passwords or
-            authentication tokens.
+            Your account deletion request will be processed
+            after account ownership verification.
+            The result will be communicated by email.
+        </p>
+
+        <p>
+            Do not send passwords, login authentication
+            tokens, or other sensitive information
+            unrelated to your deletion request.
         </p>
 
         <a class="button"
-           href="mailto:gameserasure@gmail.com?subject=CardTactics%20Account%20Deletion">
+           href="mailto:gameserasure@gmail.com?subject=CardTactics%20Account%20Deletion&amp;body=Game%3A%20CardTactics%0D%0AGuest%20ID%3A%20%0D%0ADeletion%20Code%3A%20%0D%0ARequest%3A%20">
             Request Account Deletion
         </a>
 
-        <h2>3. Data Subject to Deletion</h2>
+        <h2>4. Lost Deletion Code</h2>
+
+        <p>
+            If you still have access to the game,
+            you may issue a new deletion code or
+            delete your account directly in the app.
+        </p>
+
+        <p>
+            If you cannot access the game and have lost
+            your deletion code, please contact us
+            using the email address above.
+        </p>
+
+        <p>
+            Additional information may be requested to
+            verify account ownership.
+            If ownership cannot be verified, we may
+            be unable to process the deletion request
+            in order to protect other users' accounts.
+        </p>
+
+        <h2>5. Data Subject to Deletion</h2>
 
         <ul>
-            <li>Guest account information</li>
+            <li>Guest account information and Guest ID</li>
             <li>In-game nickname</li>
+            <li>Account authentication and deletion code information</li>
             <li>Level and experience points</li>
             <li>Account-linked game records and statistics</li>
         </ul>
 
         <p>
-            External deletion requests are processed after
-            account ownership verification. The result
-            will be communicated by email.
+            Once account deletion is completed,
+            the deleted account can no longer be used
+            to access the game, and deleted game progress
+            cannot be recovered.
+        </p>
+
+        <h2>6. Data Retention and Privacy Policy</h2>
+
+        <p>
+            After account deletion, certain information
+            may remain temporarily in disaster recovery
+            backups, security and error-related records,
+            or records required by applicable laws.
         </p>
 
         <p>
             Data independently processed by advertising
             services is subject to their respective
             privacy policies.
+        </p>
+
+        <p>
+            For more information about personal data
+            processing and data retention,
+            please review our Privacy Policy.
+        </p>
+
+        <p>
+            <a href="privacy-policy.html">
+                CardTactics Privacy Policy
+            </a>
         </p>
 
     </section>
